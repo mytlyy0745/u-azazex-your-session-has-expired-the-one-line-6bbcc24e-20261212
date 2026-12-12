@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """Write the session-expired one-liner to /output/entry.txt.
 
-The joke: you were not idle at all -- you were typing for 40 minutes.
-The site only counts mouse movement as "activity", so it logged you
-out for inactivity anyway, and now wants you to perform activity.
+The joke: you were not idle at all -- you spent 40 minutes typing a
+2,000-word form. The site only counts mouse movement as "activity",
+so it logged you out anyway; the fix it demands is just to wiggle.
 """
 
 import os
@@ -11,8 +11,8 @@ from pathlib import Path
 
 LINE = (
     "Your session expired for inactivity after 40 minutes of typing "
-    "— apparently keyboards don't count, only mouse-wiggling does. "
-    "Log in again and perform activity."
+    "a 2,000-word form — apparently keyboards don't count, only "
+    "mouse-wiggling does. Log in and wiggle."
 )
 
 
